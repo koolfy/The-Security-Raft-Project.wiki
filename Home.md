@@ -8,12 +8,13 @@ The goal of this project is to maintain a list of essential security projects th
 
 
 Rules:
-1) a project consists of open-source (comment: should we get into the FOSS argument?) code
-2) a project has at least one public stable release
-3) a project does not sell its code in any way that affects its use by the community, and other downstream projects
-4) everything else is not considered a "project" here
-5) An attempt to contact anyone listed as maintainer (even anonymously) must be made before adding a project to the list. No need to create panic by adding in random project that might be more alive than they look.
-6) Listing projects because "they are run by complete morons" will always be rejected. Forking is your decision.
+
+1. a project consists of open-source (comment: should we get into the FOSS argument?) code
+2. a project has at least one public stable release
+3. a project does not sell its code in any way that affects its use by the community, and other downstream projects
+4. everything else is not considered a "project" here
+5. An attempt to contact anyone listed as maintainer (even anonymously) must be made before adding a project to the list. No need to create panic by adding in random project that might be more alive than they look.
+6. Listing projects because "they are run by complete morons" will always be rejected. Forking is your decision.
 
 A project might be in need of:
 - More code contributors
