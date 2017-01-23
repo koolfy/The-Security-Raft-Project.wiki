@@ -31,6 +31,7 @@ Methodology:
 - If a contact is established and the current maintainers disagree that they need help, they make it to another separate list of "Hey, I'm actually doing fine :)" projects.
 - At any point in time, maintainers can request getting in and off the "Hey, I'm actually doing fine :)" list
 - All projects would benefit from your help :) this is only for projects on the verge of destruction
+- If they so desire, a short wiki page might be offered to some projects to formulate their situation, context, urgency further, in a format more descriptive than just "being on the list"
 
 Comments:
 - We are not in nay way involved in any funding process. This is just a list. Please don't make our lives complicated.
